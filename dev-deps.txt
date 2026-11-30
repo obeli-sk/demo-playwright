@@ -1,7 +1,7 @@
 curl 8.23.0
-docker 29.9.2
+docker 29.9.3
 jq 1.8.2
 just 1.59.0
-node 24.22.2
-obelisk 0.43.0-rc.19 (443db84)
+node 24.22.3
+obelisk 0.43.0-rc.21 (1b48b41)
 socat version 1.8.1.3
